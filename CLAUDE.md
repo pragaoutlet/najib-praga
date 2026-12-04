@@ -35,3 +35,27 @@ Edit every new video like that one: simple, classy, well edited.
 ## Delivery
 - Send the final **HDR file as a download** (`display: attach`); it is what gets uploaded to Meta.
 - If a preview is needed, also send a light 720p H.264 copy, labelled as preview only.
+
+# Shopify: adding new products (house routine)
+
+The user sends product photos plus: brand/name, material, sizes, colours, price. Cost is often
+given later (leave it empty until then). Create each product like
+"Polo Ralph Lauren Multicolor Pony Crew-Neck Sweatshirt" (Product/15571526648062, Dec 2026):
+
+- **Title** in store style: `<Brand> <Key detail> <Item>` (e.g. "BOSS Hybrid Quilted Gilet With Logo Badge").
+- **Description**: one short paragraph, then bullets (key detail, collar/cuffs/hem, fit, material,
+  colours, sizes), then a Care line. Brand names are fine on the website (not in ads).
+- **Vendor** "Praga Outlet"; **type** e.g. Sweatshirt; **tags**: `Men` (or `Women`), `Winter`,
+  `Fall Winter 2026-2027`, `New Collection`. SEO title "<Title> | Praga Outlet" + short SEO description.
+- **Options** Color × Size, price on every variant, stock tracked at "Shop location"
+  (gid://shopify/Location/74891559166), inventory policy DENY. Each colour's model photo as its variant image.
+- **Photo order**: main colour model, close-up, other colours' models, then ghost/front views.
+  Upload via `stagedUploadsCreate` (POST) + curl, then `productSet` with `files`.
+- **Collections** (hand-picked, must add by `collectionUpdate` → `sourcesToUpdate.selectionsToAdd`):
+  Winter Collection, Men's Winter Collection, Pullover Sweaters (round-neck tops), and the brand
+  collection (e.g. Polo Ralph Lauren). Men, New Arrivals, New Arrivals Men and Shop All fill
+  automatically from tags.
+- Create as **DRAFT**, send a short summary, publish (status ACTIVE) when the user approves.
+- Be quick: the setup is known; don't re-investigate. Ask only for what's missing (quantities per colour).
+- Photo-prompt guides for ChatGPT: men https://claude.ai/artifact/EACiWUniQsbhKuoKvreynt ,
+  women https://claude.ai/artifact/UaefuiukMb8Z72hK2euRyv
