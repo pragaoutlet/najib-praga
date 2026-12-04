@@ -42,6 +42,10 @@ The user sends product photos plus: brand/name, material, sizes, colours, price.
 given later (leave it empty until then). Create each product like
 "Polo Ralph Lauren Multicolor Pony Crew-Neck Sweatshirt" (Product/15571526648062, Dec 2026):
 
+- **Research first, every time.** Before choosing the name and writing the description: (1) search the
+  brand's official site and big retailers for the real model name and details; (2) read our own
+  existing products of the same brand/type (titles + descriptions) so the new one matches and is
+  clearly different from similar items already in the store. Never invent materials or details.
 - **Title** in store style: `<Brand> <Key detail> <Item>` (e.g. "BOSS Hybrid Quilted Gilet With Logo Badge").
 - **Description**: one short paragraph, then bullets (key detail, collar/cuffs/hem, fit, material,
   colours, sizes), then a Care line. Brand names are fine on the website (not in ads).
