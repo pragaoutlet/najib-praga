@@ -56,10 +56,12 @@ given later (leave it empty until then). Create each product like
 - **Photo order**: main colour model, close-up, other colours' models, then ghost/front views.
   Upload via `stagedUploadsCreate` (POST) + curl, then `productSet` with `files`.
 - **Collections** (hand-picked, must add by `collectionUpdate` → `sourcesToUpdate.selectionsToAdd`):
-  Winter Collection, Men's Winter Collection, Pullover Sweaters (round-neck tops), and the brand
-  collection (e.g. Polo Ralph Lauren). Men, New Arrivals, New Arrivals Men and Shop All fill
+  Winter Collection, Men's Winter Collection, the type collection (Pullover Sweaters for round-neck
+  tops, Jackets for zip-up/jackets, Polos for polos), and the brand collection (Polo Ralph Lauren,
+  BOSS Collection). Copy the collections of our closest existing product of the same type. Men, New Arrivals, New Arrivals Men and Shop All fill
   automatically from tags.
 - Create as **DRAFT**, send a short summary, publish (status ACTIVE) when the user approves.
-- Be quick: the setup is known; don't re-investigate. Ask only for what's missing (quantities per colour).
+- Be quick: the setup is known; don't re-investigate. Ask only for what's missing. When the user writes sizes like "M L L XL XXL XXXL" it means that
+  quantity per size for each colour (here 2× L, 1× the rest).
 - Photo-prompt guides for ChatGPT: men https://claude.ai/artifact/EACiWUniQsbhKuoKvreynt ,
   women https://claude.ai/artifact/UaefuiukMb8Z72hK2euRyv
