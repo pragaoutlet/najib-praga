@@ -60,6 +60,9 @@ given later (leave it empty until then). Create each product like
   tops, Jackets for zip-up/jackets, Polos for polos), and the brand collection (Polo Ralph Lauren,
   BOSS Collection). Copy the collections of our closest existing product of the same type. Men, New Arrivals, New Arrivals Men and Shop All fill
   automatically from tags.
+- **Unisex items** (e.g. beanies): tag `Men` + `Unisex` (never `Women`, it removes them from Men),
+  say "Unisex" in title and description, and add them to Women's Winter Collection too. The Women
+  collection rule is "tagged women OR Unisex".
 - Create as **DRAFT**, send a short summary, publish (status ACTIVE) when the user approves.
 - Be quick: the setup is known; don't re-investigate. Ask only for what's missing. When the user writes sizes like "M L L XL XXL XXXL" it means that
   quantity per size for each colour (here 2× L, 1× the rest).
