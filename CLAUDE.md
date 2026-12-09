@@ -52,7 +52,8 @@ given later (leave it empty until then). Create each product like
 - **Vendor** "Praga Outlet"; **type** e.g. Sweatshirt; **tags**: `Men` (or `Women`), `Winter`,
   `Fall Winter 2026-2027`, `New Collection`. SEO title "<Title> | Praga Outlet" + short SEO description.
 - **Options** Color × Size, price on every variant, stock tracked at "Shop location"
-  (gid://shopify/Location/74891559166), inventory policy DENY. Each colour's model photo as its variant image.
+  (gid://shopify/Location/74891559166), inventory policy DENY, **taxable: false** on every variant
+  (no tax is charged on any product; also when adding colours/variants to existing products). Each colour's model photo as its variant image.
 - **Photo order**: main colour model, close-up, other colours' models, then ghost/front views.
   Upload via `stagedUploadsCreate` (POST) + curl, then `productSet` with `files`.
 - **Collections** (hand-picked, must add by `collectionUpdate` → `sourcesToUpdate.selectionsToAdd`):
