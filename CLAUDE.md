@@ -66,5 +66,8 @@ given later (leave it empty until then). Create each product like
 - Create as **DRAFT**, send a short summary, publish (status ACTIVE) when the user approves.
 - Be quick: the setup is known; don't re-investigate. Ask only for what's missing. When the user writes sizes like "M L L XL XXL XXXL" it means that
   quantity per size for each colour (here 2× L, 1× the rest).
+- **Restocked archived items**: when checking the store (e.g. with "check the ads"), if an ARCHIVED product
+  gets stock again (even 1 piece), reactivate it (status ACTIVE). Items archived on purpose with stock still
+  in them (old season, merged into a set, duplicates) are listed to the user instead of reactivated blindly.
 - Photo-prompt guides for ChatGPT: men https://claude.ai/artifact/EACiWUniQsbhKuoKvreynt ,
   women https://claude.ai/artifact/UaefuiukMb8Z72hK2euRyv
