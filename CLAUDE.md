@@ -63,6 +63,15 @@ given later (leave it empty until then). Create each product like
   tops, Jackets for zip-up/jackets, Polos for polos), and the brand collection (Polo Ralph Lauren,
   BOSS Collection). Copy the collections of our closest existing product of the same type. Men, New Arrivals, New Arrivals Men and Shop All fill
   automatically from tags.
+- **Collections checklist (do ALL in the first pass, then verify before the summary):**
+  Men: Winter Collection, Men's Winter Collection, type collection, brand collection, + automatic Men,
+  New Arrivals, New Arrivals Men, Shop All, Gifts for Him. Women: Winter Collection, Women's Winter
+  Collection, Women's Jackets (or the women type collection), brand collection, + automatic Women,
+  New Arrivals, New Arrivals Women, Shop All, Gifts for Her. Beanies/hats also go in Hats & Beanies.
+  If the brand has no collection yet, create it (smart: title starts with "<Brand> ") and publish it to
+  Online Store, POS and Facebook. Also set the product **Category** (e.g. Puffer Jackets). Before
+  answering, re-query `product.collections` and list them all in the summary; the admin page shows the
+  automatic ones only after a refresh, so tell the user to refresh if they look missing.
 - **Unisex items** (e.g. beanies): tag `Men` + `Unisex` (never `Women`, it removes them from Men),
   say "Unisex" in title and description, and add them to Women's Winter Collection too. The Women
   collection rule is "tagged women OR Unisex".
