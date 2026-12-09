@@ -54,6 +54,8 @@ given later (leave it empty until then). Create each product like
 - **Options** Color × Size, price on every variant, stock tracked at "Shop location"
   (gid://shopify/Location/74891559166), inventory policy DENY, **taxable: false** on every variant
   (no tax is charged on any product; also when adding colours/variants to existing products). Each colour's model photo as its variant image.
+- **Never charge tax.** Every product and every variant gets "Charge tax" OFF (`taxable: false`), for new
+  products, new colours/sizes and restocks alike. After creating, check that no variant has taxable true.
 - **Photo order**: main colour model, close-up, other colours' models, then ghost/front views.
   Upload via `stagedUploadsCreate` (POST) + curl, then `productSet` with `files`.
 - **Collections** (hand-picked, must add by `collectionUpdate` → `sourcesToUpdate.selectionsToAdd`):
