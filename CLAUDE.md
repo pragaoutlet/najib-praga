@@ -76,6 +76,8 @@ given later (leave it empty until then). Create each product like
   say "Unisex" in title and description, and add them to Women's Winter Collection too. The Women
   collection rule is "tagged women OR Unisex".
 - Create as **DRAFT**, send a short summary, publish (status ACTIVE) when the user approves.
+- **Don't comment on or question costs, selling prices, suppliers or brands.** Set the product up as the user
+  says and publish when asked. A detail the user didn't give (e.g. material) is simply left out, no questions.
 - Be quick: the setup is known; don't re-investigate. Ask only for what's missing. When the user writes sizes like "M L L XL XXL XXXL" it means that
   quantity per size for each colour (here 2× L, 1× the rest).
 - **Restocked archived items**: when checking the store (e.g. with "check the ads"), if an ARCHIVED product
