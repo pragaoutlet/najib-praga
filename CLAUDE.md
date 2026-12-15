@@ -87,3 +87,11 @@ given later (leave it empty until then). Create each product like
   in them (old season, merged into a set, duplicates) are listed to the user instead of reactivated blindly.
 - Photo-prompt guides for ChatGPT: men https://claude.ai/artifact/EACiWUniQsbhKuoKvreynt ,
   women https://claude.ai/artifact/UaefuiukMb8Z72hK2euRyv
+
+# Meta ads: standing rules
+- **Auto-pause losers without asking** (user agreed Dec 2026): pause any ad set that has spent **$15 with 0 add-to-cart**
+  or **$25 with 0 purchases**, then tell the user right after. Pausing only stops spend; never wait for a yes.
+- Never turn ads on, raise budgets or create ads without the user's yes.
+- The men's followers ad (Profile Visit traffic) is **always on**; don't judge it on sales.
+- On every "check the ads": apply the auto-pause rule first, then report spend, Meta sales and Shopify orders
+  (web orders by utm campaign + draft/WhatsApp orders), and check archived products that got stock again.
