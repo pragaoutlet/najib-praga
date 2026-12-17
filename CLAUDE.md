@@ -89,8 +89,10 @@ given later (leave it empty until then). Create each product like
   women https://claude.ai/artifact/UaefuiukMb8Z72hK2euRyv
 
 # Meta ads: standing rules
-- **Auto-pause losers without asking** (user agreed Dec 2026): pause any ad set that has spent **$15 with 0 add-to-cart**
-  or **$25 with 0 purchases**, then tell the user right after. Pausing only stops spend; never wait for a yes.
+- **Auto-pause losers without asking** (user agreed Dec 2026, tightened 17 Dec 2026): pause any sales ad set that
+  **spends $15 in a day without a sale** (also: $15 lifetime with 0 add-to-cart), then tell the user right after.
+  Check this on every look at the ads, not only on "check the ads". Pausing only stops spend; never wait for a yes.
+  The followers/Profile Visit ad is exempt.
 - Never turn ads on, raise budgets or create ads without the user's yes.
 - The men's followers ad (Profile Visit traffic) is **always on**; don't judge it on sales.
 - On every "check the ads": apply the auto-pause rule first, then report spend, Meta sales and Shopify orders
