@@ -96,6 +96,8 @@ given later (leave it empty until then). Create each product like
   Check this on every look at the ads, not only on "check the ads". Pausing only stops spend; never wait for a yes.
   The followers/Profile Visit ad is exempt.
 - Never turn ads on, raise budgets or create ads without the user's yes.
+- **Ad links go to the collection, never to one product**: men's ads → https://pragaoutlet.com/collections/men ,
+  women's ads → https://pragaoutlet.com/collections/women (even when the video shows one item).
 - The men's followers ad (Profile Visit traffic) is **always on**; don't judge it on sales.
 - On every "check the ads": apply the auto-pause rule first, then report spend, Meta sales and Shopify orders
   (web orders by utm campaign + draft/WhatsApp orders), and check archived products that got stock again.
